@@ -36,7 +36,8 @@ window.CONFIG = {
         { name: "UnixPorn", url: "https://www.reddit.com/r/unixporn" },
         { name: "Caelestia", url: "https://github.com/caelestia-dots/shell" },
         { name: "GrapheneOS", url: "https://grapheneos.org/" },
-        { name: "CachyOS", url: "https://cachyos.org/" },
+        { name: "Gentoo", url: "https://gentoo.org/" },
+        { name: "Noctalia-Shell", url: "https://noctalia.dev/shell/" },
       ],
     },
     {
