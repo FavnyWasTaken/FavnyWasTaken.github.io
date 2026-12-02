@@ -10,7 +10,6 @@ window.CONFIG = {
       links: [
         { name: "Proton", url: "https://account.proton.me/login" },
         { name: "GitHub", url: "https://github.com/login/" },
-        { name: "Bitwarden", url: "https://vault.bitwarden.com/#/login" },
         { name: "Tuta Mail", url: "https://mail.tutanota.com/login" },
         { name: "Minecraft", url: "https://www.minecraft.net/en-us/login" },
         { name: "Discord", url: "https://discord.com" },
