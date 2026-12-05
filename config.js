@@ -1,6 +1,6 @@
 window.CONFIG = {
   title: "New Tab",
-  prompt: "favny@arch ~/",
+  prompt: "favny@gentoo ~/",
   search: "https://duckduckgo.com/?q=",
   theme: { bg: "#0d0d0d", text: "#c9c9c9", leaf: "#171717" },
   hero: { src: "img/cat.webp", w: 460 },
@@ -18,24 +18,23 @@ window.CONFIG = {
       ],
     },
     {
-      title: "Tools", color: "#bdbdbd",
+      title: "1-st Tools", color: "#bdbdbd",
       links: [
         { name: "Duck AI", url: "https://duck.ai/" },
         { name: "IloveIMG", url: "https://www.iloveimg.com/" },
         { name: "Binternet", url: "https://bn.bloat.cat/" },
-        { name: "Get Color", url: "https://get-color.com/" },
-        { name: "YouTube", url: "https://www.youtube.com/" },
+        { name: "Get Color", url: "https://get-color.com/image/" },
         { name: "Proton AI", url: "https://lumo.proton.me/guest/" },
         { name: "2IP", url: "https://2ip.io/" },
       ],
     },
     {
-      title: "Reddit & GitHub", color: "#d4d4d4",
+      title: "2-nd Tools", color: "#d4d4d4",
       links: [
         { name: "UnixPorn", url: "https://www.reddit.com/r/unixporn" },
-        { name: "GrapheneOS", url: "https://grapheneos.org/" },
-        { name: "Gentoo", url: "https://gentoo.org/" },
-        { name: "Noctalia-Shell", url: "https://noctalia.dev/shell/" },
+        { name: "Gemini", url: "https://google.com/" },
+        { name: "llama-cpp", url: "http://127.0.0.1:8080" },
+        { name: "YouTube", url: "https://www.youtube.com/" },
       ],
     },
     {
